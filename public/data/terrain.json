@@ -1,0 +1,12 @@
+{
+ "crs": "EPSG:2056",
+ "e0": 2470100,
+ "n0": 1309900,
+ "cell": 200,
+ "cols": 1900,
+ "rows": 1250,
+ "minH": 64.5,
+ "maxH": 4791.8,
+ "skyMin": 0.556,
+ "attribution": "Copernicus DEM GLO-90, \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved."
+}

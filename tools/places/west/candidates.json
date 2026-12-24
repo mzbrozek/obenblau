@@ -1,0 +1,742 @@
+[
+  {
+    "id": "gurten",
+    "name": "Gurten",
+    "region": "Plateau",
+    "lat": 46.917377,
+    "lon": 7.443591,
+    "elev": 858,
+    "station": {
+      "id": "8507099",
+      "name": "Gurten Kulm",
+      "lat": 46.919609,
+      "lon": 7.439748
+    },
+    "walkMin": 8,
+    "access": "Funicular",
+    "kind": "summit",
+    "url": "https://www.gurtenpark.ch/gurtenbahn",
+    "viewDir": 150,
+    "seasonal": false
+  },
+  {
+    "id": "weissenstein",
+    "name": "Weissenstein",
+    "region": "Jura",
+    "lat": 47.251651,
+    "lon": 7.50898,
+    "elev": 1277,
+    "station": {
+      "id": "8500252",
+      "name": "Weissenstein",
+      "lat": 47.251846,
+      "lon": 7.508326
+    },
+    "walkMin": 8,
+    "access": "Cable car",
+    "kind": "terrace",
+    "url": "https://www.seilbahn-weissenstein.ch/",
+    "viewDir": 155,
+    "seasonal": true
+  },
+  {
+    "id": "chaumont",
+    "name": "Chaumont",
+    "region": "Jura",
+    "lat": 47.026525,
+    "lon": 6.956852,
+    "elev": 1087,
+    "station": {
+      "id": "8504269",
+      "name": "Chaumont (FUNI)",
+      "lat": 47.026588,
+      "lon": 6.95747
+    },
+    "walkMin": 3,
+    "access": "Funicular",
+    "kind": "terrace",
+    "url": "https://www.transn.ch/funi-fondue/",
+    "viewDir": 138,
+    "seasonal": false
+  },
+  {
+    "id": "vue-des-alpes",
+    "name": "La Vue-des-Alpes",
+    "region": "Jura",
+    "lat": 47.071881,
+    "lon": 6.87081,
+    "elev": 1274,
+    "station": {
+      "id": "8587436",
+      "name": "La Vue-des-Alpes, col",
+      "lat": 47.072769,
+      "lon": 6.869579
+    },
+    "walkMin": 5,
+    "access": "Bus (selected winter days)",
+    "kind": "terrace",
+    "url": "https://busalpin.ch/fr/regions/chasseral/hiver",
+    "viewDir": 142,
+    "seasonal": false
+  },
+  {
+    "id": "col-du-mollendruz",
+    "name": "Col du Mollendruz",
+    "region": "Jura",
+    "lat": 46.649308,
+    "lon": 6.365727,
+    "elev": 1180,
+    "station": {
+      "id": "8570158",
+      "name": "Mollendruz, col",
+      "lat": 46.649185,
+      "lon": 6.367465
+    },
+    "walkMin": 5,
+    "access": "Weekend bus",
+    "kind": "pass",
+    "url": "https://www.mbc.ch/loisirs-hivernaux",
+    "viewDir": 125,
+    "seasonal": false
+  },
+  {
+    "id": "les-pleiades",
+    "name": "Les Pléiades",
+    "region": "Prealps",
+    "lat": 46.483204,
+    "lon": 6.910281,
+    "elev": 1351,
+    "station": {
+      "id": "8501288",
+      "name": "Les Pléiades",
+      "lat": 46.483297,
+      "lon": 6.909841
+    },
+    "walkMin": 5,
+    "access": "Rack railway",
+    "kind": "terrace",
+    "url": "https://www.mob.ch/en/stories/vevey-les-pleiades-line",
+    "viewDir": 230,
+    "seasonal": false
+  },
+  {
+    "id": "rochers-de-naye",
+    "name": "Rochers-de-Naye",
+    "region": "Prealps",
+    "lat": 46.431501,
+    "lon": 6.978601,
+    "elev": 1974,
+    "station": {
+      "id": "8501369",
+      "name": "Rochers-de-Naye",
+      "lat": 46.431679,
+      "lon": 6.97902
+    },
+    "walkMin": 5,
+    "access": "Rack railway (limited in winter)",
+    "kind": "terrace",
+    "url": "https://www.mob.ch/en/stories/rochers-de-naye",
+    "viewDir": 245,
+    "seasonal": false
+  },
+  {
+    "id": "vounetz",
+    "name": "Vounetz",
+    "region": "Prealps",
+    "lat": 46.626501,
+    "lon": 7.207434,
+    "elev": 1612,
+    "station": {
+      "id": "8530022",
+      "name": "Vounetse",
+      "lat": 46.626025,
+      "lon": 7.207139
+    },
+    "walkMin": 3,
+    "access": "Gondola",
+    "kind": "terrace",
+    "url": "https://www.charmey.ch/restaurants/le-vounetz/",
+    "viewDir": 235,
+    "seasonal": true
+  },
+  {
+    "id": "moleson",
+    "name": "Le Moléson",
+    "region": "Prealps",
+    "lat": 46.547367,
+    "lon": 7.018181,
+    "elev": 1972,
+    "station": {
+      "id": "8504748",
+      "name": "Le Moléson",
+      "lat": 46.547291,
+      "lon": 7.018483
+    },
+    "walkMin": 8,
+    "access": "Funicular and cable car",
+    "kind": "terrace",
+    "url": "https://www.moleson.ch/horaires/",
+    "viewDir": 310,
+    "seasonal": true
+  },
+  {
+    "id": "col-de-bretaye",
+    "name": "Col de Bretaye",
+    "region": "Prealps",
+    "lat": 46.322099,
+    "lon": 7.073676,
+    "elev": 1808,
+    "station": {
+      "id": "8501499",
+      "name": "Col-de-Bretaye",
+      "lat": 46.321932,
+      "lon": 7.073613
+    },
+    "walkMin": 5,
+    "access": "Rack railway",
+    "kind": "pass",
+    "url": "https://tpc.ch/info-horaire27/",
+    "viewDir": 132,
+    "seasonal": false
+  },
+  {
+    "id": "la-berneuse",
+    "name": "La Berneuse",
+    "region": "Prealps",
+    "lat": 46.359603,
+    "lon": 7.002116,
+    "elev": 2042,
+    "station": {
+      "id": "8501486",
+      "name": "Berneuse (Leysin)",
+      "lat": 46.359533,
+      "lon": 7.00288
+    },
+    "walkMin": 4,
+    "access": "Gondola",
+    "kind": "terrace",
+    "url": "https://www.alpesvaudoises.ch/en/P22651/leysin/leysin-la-berneuse-cable-car",
+    "viewDir": 228,
+    "seasonal": true
+  },
+  {
+    "id": "niederhorn",
+    "name": "Niederhorn",
+    "region": "Prealps",
+    "lat": 46.710242,
+    "lon": 7.774448,
+    "elev": 1934,
+    "station": {
+      "id": "8507195",
+      "name": "Niederhorn",
+      "lat": 46.710558,
+      "lon": 7.775161
+    },
+    "walkMin": 4,
+    "access": "Funicular and gondola",
+    "kind": "terrace",
+    "url": "https://www.niederhorn.ch/fahrplan-preise/fahrplan",
+    "viewDir": 150,
+    "seasonal": true
+  },
+  {
+    "id": "stockhorn",
+    "name": "Stockhorn",
+    "region": "Prealps",
+    "lat": 46.693487,
+    "lon": 7.538114,
+    "elev": 2139,
+    "station": {
+      "id": "8507260",
+      "name": "Stockhorn",
+      "lat": 46.693493,
+      "lon": 7.538374
+    },
+    "walkMin": 5,
+    "access": "Cable car",
+    "kind": "terrace",
+    "url": "https://stockhorn.ch/inform/timetable-prices/timetable-winter",
+    "viewDir": 143,
+    "seasonal": true
+  },
+  {
+    "id": "kleine-scheidegg",
+    "name": "Kleine Scheidegg",
+    "region": "Alps",
+    "lat": 46.584597,
+    "lon": 7.961016,
+    "elev": 2051,
+    "station": {
+      "id": "8507374",
+      "name": "Kleine Scheidegg",
+      "lat": 46.584792,
+      "lon": 7.960124
+    },
+    "walkMin": 4,
+    "access": "Rack railway",
+    "kind": "pass",
+    "url": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/jungfrau-eiger-walk-winter-hiking/",
+    "viewDir": 115,
+    "seasonal": false
+  },
+  {
+    "id": "eigergletscher",
+    "name": "Eigergletscher",
+    "region": "Alps",
+    "lat": 46.574378,
+    "lon": 7.974661,
+    "elev": 2310,
+    "station": {
+      "id": "8507361",
+      "name": "Eigergletscher",
+      "lat": 46.574808,
+      "lon": 7.974075
+    },
+    "walkMin": 6,
+    "access": "Rack railway or gondola",
+    "kind": "ridge",
+    "url": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/jungfrau-eiger-walk-winter-hiking/",
+    "viewDir": 135,
+    "seasonal": false
+  },
+  {
+    "id": "maennlichen",
+    "name": "Männlichen",
+    "region": "Alps",
+    "lat": 46.618168,
+    "lon": 7.938058,
+    "elev": 2342,
+    "station": {
+      "id": "8507357",
+      "name": "Männlichen (Luftseilb. Wengen)",
+      "lat": 46.61308,
+      "lon": 7.940981
+    },
+    "walkMin": 20,
+    "access": "Cable car and winter footpath",
+    "kind": "summit",
+    "url": "https://www.maennlichen.ch/de/winter/erleben/winterwandern.html",
+    "viewDir": 160,
+    "seasonal": true
+  },
+  {
+    "id": "grindelwald-first",
+    "name": "Grindelwald First",
+    "region": "Alps",
+    "lat": 46.659276,
+    "lon": 8.053709,
+    "elev": 2168,
+    "station": {
+      "id": "8507354",
+      "name": "First (Grindelwald)",
+      "lat": 46.659865,
+      "lon": 8.053819
+    },
+    "walkMin": 5,
+    "access": "Gondola",
+    "kind": "terrace",
+    "url": "https://www.jungfrau.ch/de-ch/grindelwaldfirst/",
+    "viewDir": 185,
+    "seasonal": true
+  },
+  {
+    "id": "schilthorn",
+    "name": "Schilthorn",
+    "region": "Alps",
+    "lat": 46.557281,
+    "lon": 7.834913,
+    "elev": 2967,
+    "station": {
+      "id": "8507457",
+      "name": "Schilthorn",
+      "lat": 46.557262,
+      "lon": 7.83525
+    },
+    "walkMin": 5,
+    "access": "Cable car",
+    "kind": "summit",
+    "url": "https://schilthorn.ch/cmsfiles/posts/documents/schilthorn_winterguide_2026_2027.pdf",
+    "viewDir": 105,
+    "seasonal": true
+  },
+  {
+    "id": "birg",
+    "name": "Birg Skyline terrace",
+    "region": "Alps",
+    "lat": 46.56165,
+    "lon": 7.857603,
+    "elev": 2669,
+    "station": {
+      "id": "8507456",
+      "name": "Birg (Schilthornbahn)",
+      "lat": 46.561827,
+      "lon": 7.857797
+    },
+    "walkMin": 4,
+    "access": "Cable car",
+    "kind": "terrace",
+    "url": "https://schilthorn.ch/de/Info/Birg_2677_m_._8783_ft",
+    "viewDir": 100,
+    "seasonal": true
+  },
+  {
+    "id": "sunnbuel",
+    "name": "Sunnbüel",
+    "region": "Alps",
+    "lat": 46.457819,
+    "lon": 7.650293,
+    "elev": 1932,
+    "station": {
+      "id": "8507261",
+      "name": "Sunnbüel",
+      "lat": 46.457961,
+      "lon": 7.650448
+    },
+    "walkMin": 4,
+    "access": "Cable car",
+    "kind": "terrace",
+    "url": "https://sunnbuel.ch/en/winter/",
+    "viewDir": 208,
+    "seasonal": true
+  },
+  {
+    "id": "engstligenalp",
+    "name": "Engstligenalp",
+    "region": "Alps",
+    "lat": 46.449065,
+    "lon": 7.565027,
+    "elev": 1960,
+    "station": {
+      "id": "8530313",
+      "name": "Engstligenalp",
+      "lat": 46.449402,
+      "lon": 7.565144
+    },
+    "walkMin": 7,
+    "access": "Cable car",
+    "kind": "terrace",
+    "url": "https://engstligenalp.ch/winter/essen-trinken/restaurant/",
+    "viewDir": 200,
+    "seasonal": true
+  },
+  {
+    "id": "tschentenalp",
+    "name": "Tschentenalp",
+    "region": "Alps",
+    "lat": 46.498513,
+    "lon": 7.546022,
+    "elev": 1928,
+    "station": {
+      "id": "8531082",
+      "name": "Tschentenalp",
+      "lat": 46.498709,
+      "lon": 7.545884
+    },
+    "walkMin": 3,
+    "access": "Gondola",
+    "kind": "terrace",
+    "url": "https://tschentenalp.ch/en/activities/giant-swing/",
+    "viewDir": 130,
+    "seasonal": true
+  },
+  {
+    "id": "gornergrat",
+    "name": "Gornergrat",
+    "region": "Alps",
+    "lat": 45.983252,
+    "lon": 7.78439,
+    "elev": 3128,
+    "station": {
+      "id": "8501694",
+      "name": "Gornergrat",
+      "lat": 45.983316,
+      "lon": 7.782195
+    },
+    "walkMin": 10,
+    "access": "Rack railway",
+    "kind": "ridge",
+    "url": "https://www.gornergrat.ch/en/pages/influencer-guide",
+    "viewDir": 240,
+    "seasonal": false
+  },
+  {
+    "id": "riffelberg",
+    "name": "Riffelberg",
+    "region": "Alps",
+    "lat": 45.992793,
+    "lon": 7.754914,
+    "elev": 2583,
+    "station": {
+      "id": "8501692",
+      "name": "Riffelberg",
+      "lat": 45.992947,
+      "lon": 7.755093
+    },
+    "walkMin": 5,
+    "access": "Rack railway",
+    "kind": "terrace",
+    "url": "https://www.gornergrat.ch/en/pages/ticket",
+    "viewDir": 245,
+    "seasonal": false
+  },
+  {
+    "id": "rotenboden",
+    "name": "Rotenboden",
+    "region": "Alps",
+    "lat": 45.984149,
+    "lon": 7.765214,
+    "elev": 2815,
+    "station": {
+      "id": "8501693",
+      "name": "Rotenboden",
+      "lat": 45.984471,
+      "lon": 7.76537
+    },
+    "walkMin": 4,
+    "access": "Rack railway",
+    "kind": "ridge",
+    "url": "https://www.gornergrat.ch/en/products/sledging-on-rotenboden",
+    "viewDir": 235,
+    "seasonal": false
+  },
+  {
+    "id": "sunnegga",
+    "name": "Sunnegga",
+    "region": "Alps",
+    "lat": 46.016781,
+    "lon": 7.769961,
+    "elev": 2283,
+    "station": {
+      "id": "8530213",
+      "name": "Sunnegga",
+      "lat": 46.0173,
+      "lon": 7.769996
+    },
+    "walkMin": 4,
+    "access": "Funicular",
+    "kind": "terrace",
+    "url": "https://www.matterhornparadise.ch/en/experience/peaks/sunnegga",
+    "viewDir": 227,
+    "seasonal": true
+  },
+  {
+    "id": "rothorn-zermatt",
+    "name": "Rothorn above Zermatt",
+    "region": "Alps",
+    "lat": 46.021009,
+    "lon": 7.79765,
+    "elev": 3103,
+    "station": {
+      "id": "8530215",
+      "name": "Rothorn VS",
+      "lat": 46.021536,
+      "lon": 7.797395
+    },
+    "walkMin": 5,
+    "access": "Funicular, gondola and cable car",
+    "kind": "terrace",
+    "url": "https://www.matterhornparadise.ch/en/discover/peaks/rothorn",
+    "viewDir": 225,
+    "seasonal": true
+  },
+  {
+    "id": "eggishorn",
+    "name": "Eggishorn viewpoint",
+    "region": "Alps",
+    "lat": 46.427763,
+    "lon": 8.093475,
+    "elev": 2871,
+    "station": {
+      "id": "8501442",
+      "name": "Eggishorn",
+      "lat": 46.427091,
+      "lon": 8.093416
+    },
+    "walkMin": 5,
+    "access": "Cable car",
+    "kind": "ridge",
+    "url": "https://www.aletscharena.ch/en/here-now/live/news/article/which-sports-facilities-can-i-use-as-a-pedestrian-in-winter",
+    "viewDir": 314,
+    "seasonal": true
+  },
+  {
+    "id": "moosfluh",
+    "name": "Moosfluh viewpoint",
+    "region": "Alps",
+    "lat": 46.396009,
+    "lon": 8.048138,
+    "elev": 2332,
+    "station": {
+      "id": "8530241",
+      "name": "Moosfluh",
+      "lat": 46.395856,
+      "lon": 8.048222
+    },
+    "walkMin": 4,
+    "access": "Gondola",
+    "kind": "ridge",
+    "url": "https://www.aletscharena.ch/en/here-now/live/news/article/which-sports-facilities-can-i-use-as-a-pedestrian-in-winter",
+    "viewDir": 348,
+    "seasonal": true
+  },
+  {
+    "id": "kreuzboden",
+    "name": "Kreuzboden",
+    "region": "Alps",
+    "lat": 46.138436,
+    "lon": 7.963243,
+    "elev": 2397,
+    "station": {
+      "id": "8530230",
+      "name": "Kreuzboden",
+      "lat": 46.138439,
+      "lon": 7.964311
+    },
+    "walkMin": 4,
+    "access": "Gondola",
+    "kind": "terrace",
+    "url": "https://www.saas-fee.ch/de/services-informationen/tarife-fahrplaene-bergbahnen/fahrplaene-bergbahnen/fahrplaene-bergbahnen/winter/saas-grund",
+    "viewDir": 253,
+    "seasonal": true
+  },
+  {
+    "id": "magglingen",
+    "name": "Magglingen terrace",
+    "region": "Jura",
+    "lat": 47.137769,
+    "lon": 7.213355,
+    "elev": 869,
+    "station": {
+      "id": "8504355",
+      "name": "Magglingen/Macolin",
+      "lat": 47.13911,
+      "lon": 7.21446
+    },
+    "walkMin": 6,
+    "access": "Funicular",
+    "kind": "terrace",
+    "url": "https://vb-tpb.ch/de/netzinfo?line=22",
+    "viewDir": 145,
+    "seasonal": false
+  },
+  {
+    "id": "les-rasses",
+    "name": "Les Rasses terrace",
+    "region": "Jura",
+    "lat": 46.827317,
+    "lon": 6.534905,
+    "elev": 1172,
+    "station": {
+      "id": "8579287",
+      "name": "Les Rasses, Grand-Hôtel",
+      "lat": 46.827887,
+      "lon": 6.534498
+    },
+    "walkMin": 5,
+    "access": "Bus",
+    "kind": "terrace",
+    "url": "https://admin-website-478fe4.travys.ch/app/uploads/2025/11/Travys-regional-2026-schematique.pdf",
+    "viewDir": 136,
+    "seasonal": false
+  },
+  {
+    "id": "mont-soleil",
+    "name": "Mont-Soleil belvedere",
+    "region": "Jura",
+    "lat": 47.15443,
+    "lon": 6.986679,
+    "elev": 1145,
+    "station": {
+      "id": "8504361",
+      "name": "Mont-Soleil (funiculaire)",
+      "lat": 47.158611,
+      "lon": 6.993771
+    },
+    "walkMin": 20,
+    "access": "Funicular and footpath",
+    "kind": "ridge",
+    "url": "https://www.funisolaire.ch/a-propos/Horaires-et-tarifs",
+    "viewDir": 145,
+    "seasonal": false
+  },
+  {
+    "id": "st-cergue",
+    "name": "St-Cergue Vieux Château",
+    "region": "Jura",
+    "lat": 46.442539,
+    "lon": 6.158994,
+    "elev": 1124,
+    "station": {
+      "id": "8501062",
+      "name": "St-Cergue",
+      "lat": 46.44861,
+      "lon": 6.160359
+    },
+    "walkMin": 25,
+    "access": "Train and village footpath",
+    "kind": "ridge",
+    "url": "https://www.nstcm.ch/data/dataimages/Upload/IV/H27_guides/R54-R55.pdf",
+    "viewDir": 140,
+    "seasonal": false
+  },
+  {
+    "id": "gemmipass",
+    "name": "Gemmi Pass",
+    "region": "Alps",
+    "lat": 46.397691,
+    "lon": 7.615924,
+    "elev": 2340,
+    "station": {
+      "id": "8501657",
+      "name": "Gemmipass",
+      "lat": 46.397994,
+      "lon": 7.616276
+    },
+    "walkMin": 4,
+    "access": "Cable car",
+    "kind": "terrace",
+    "url": "https://www.gemmi.ch/de/planen-buchen/oeffnungszeiten-betriebsinformationen",
+    "viewDir": 142,
+    "seasonal": true
+  },
+  {
+    "id": "mont-fort",
+    "name": "Mont Fort",
+    "region": "Alps",
+    "lat": 46.080547,
+    "lon": 7.318723,
+    "elev": 3328,
+    "station": {
+      "id": "8530102",
+      "name": "Mont-Fort",
+      "lat": 46.080109,
+      "lon": 7.318287
+    },
+    "walkMin": 10,
+    "access": "Cable car",
+    "kind": "summit",
+    "url": "https://verbier4vallees.ch/en/blog/archives/a-day-at-mont-fort_blog_923197",
+    "viewDir": 155,
+    "seasonal": true
+  },
+  {
+    "id": "hohsaas",
+    "name": "Hohsaas",
+    "region": "Alps",
+    "lat": 46.139904,
+    "lon": 7.989065,
+    "elev": 3100,
+    "station": {
+      "id": "8530228",
+      "name": "Hohsaas",
+      "lat": 46.14002,
+      "lon": 7.989095
+    },
+    "walkMin": 4,
+    "access": "Gondola",
+    "kind": "terrace",
+    "url": "https://www.saas-fee.ch/de/services-informationen/tarife-fahrplaene-bergbahnen/fahrplaene-bergbahnen/fahrplaene-bergbahnen/winter/saas-grund",
+    "viewDir": 237,
+    "seasonal": true
+  }
+]

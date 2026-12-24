@@ -1,0 +1,436 @@
+{
+  "conclusion": "The model does not beat climatology on paired median top error. It improves the sunshine Brier score.",
+  "training": {
+    "datesInclusiveUtc": [
+      "2024-11-01",
+      "2025-02-28"
+    ],
+    "zoneHours": 3363,
+    "stationHours": 10786,
+    "bracketHours": 299,
+    "matchedBracketHours": 293,
+    "missingZoneHours": 0,
+    "candidates": 288
+  },
+  "heldOut": {
+    "datesInclusiveUtc": [
+      "2025-11-01",
+      "2026-02-28"
+    ],
+    "missingZoneHours": 0,
+    "missingStationHours": 0,
+    "mixedStationHours": 1700
+  },
+  "overall": {
+    "zoneHours": 3354,
+    "stationCount": 20,
+    "bracketHours": 339,
+    "pairedTopHours": 330,
+    "medianObservedBracketWidthM": 357,
+    "model": {
+      "top": {
+        "n": 330,
+        "missingTops": 9,
+        "medianErrorM": 119,
+        "p80ErrorM": 241,
+        "pairedMedianErrorM": 119,
+        "pairedP80ErrorM": 241,
+        "medianDistanceToBracketM": 0,
+        "medianBandWidthM": 496,
+        "bandCoverage": 0.7848,
+        "bandCoverageCountingMissing": 0.764,
+        "coverageLowerBound": 0.1152,
+        "coverageUpperBound": 0.9182
+      },
+      "sun": {
+        "n": 10753,
+        "sunN": 5078,
+        "darkN": 5675,
+        "hits": 3502,
+        "falseAlarms": 299,
+        "hitRate": 0.6896,
+        "falseAlarmRate": 0.0527,
+        "brierScore": 0.1301,
+        "balancedAccuracy": 0.8185
+      }
+    },
+    "baseline": {
+      "top": {
+        "n": 339,
+        "missingTops": 0,
+        "medianErrorM": 34,
+        "p80ErrorM": 313,
+        "pairedMedianErrorM": 34,
+        "pairedP80ErrorM": 313,
+        "medianDistanceToBracketM": 0,
+        "medianBandWidthM": 154,
+        "bandCoverage": 0.826,
+        "bandCoverageCountingMissing": 0.826,
+        "coverageLowerBound": 0.1357,
+        "coverageUpperBound": 0.8761
+      },
+      "sun": {
+        "n": 10753,
+        "sunN": 5078,
+        "darkN": 5675,
+        "hits": 3117,
+        "falseAlarms": 1986,
+        "hitRate": 0.6138,
+        "falseAlarmRate": 0.35,
+        "brierScore": 0.231,
+        "balancedAccuracy": 0.6319
+      }
+    }
+  },
+  "byZone": {
+    "west": {
+      "zoneHours": 667,
+      "stationCount": 3,
+      "bracketHours": 103,
+      "pairedTopHours": 102,
+      "medianObservedBracketWidthM": 651,
+      "model": {
+        "top": {
+          "n": 102,
+          "missingTops": 1,
+          "medianErrorM": 129,
+          "p80ErrorM": 303,
+          "pairedMedianErrorM": 129,
+          "pairedP80ErrorM": 303,
+          "medianDistanceToBracketM": 0,
+          "medianBandWidthM": 443,
+          "bandCoverage": 0.7549,
+          "bandCoverageCountingMissing": 0.7476,
+          "coverageLowerBound": 0,
+          "coverageUpperBound": 0.951
+        },
+        "sun": {
+          "n": 1678,
+          "sunN": 694,
+          "darkN": 984,
+          "hits": 450,
+          "falseAlarms": 37,
+          "hitRate": 0.6484,
+          "falseAlarmRate": 0.0376,
+          "brierScore": 0.133,
+          "balancedAccuracy": 0.8054
+        }
+      },
+      "baseline": {
+        "top": {
+          "n": 103,
+          "missingTops": 0,
+          "medianErrorM": 0,
+          "p80ErrorM": 0,
+          "pairedMedianErrorM": 0,
+          "pairedP80ErrorM": 0,
+          "medianDistanceToBracketM": 0,
+          "medianBandWidthM": 0,
+          "bandCoverage": 0.9029,
+          "bandCoverageCountingMissing": 0.9029,
+          "coverageLowerBound": 0,
+          "coverageUpperBound": 0.9709
+        },
+        "sun": {
+          "n": 1678,
+          "sunN": 694,
+          "darkN": 984,
+          "hits": 271,
+          "falseAlarms": 248,
+          "hitRate": 0.3905,
+          "falseAlarmRate": 0.252,
+          "brierScore": 0.2316,
+          "balancedAccuracy": 0.5692
+        }
+      }
+    },
+    "central": {
+      "zoneHours": 667,
+      "stationCount": 4,
+      "bracketHours": 73,
+      "pairedTopHours": 72,
+      "medianObservedBracketWidthM": 111,
+      "model": {
+        "top": {
+          "n": 72,
+          "missingTops": 1,
+          "medianErrorM": 113,
+          "p80ErrorM": 205,
+          "pairedMedianErrorM": 113,
+          "pairedP80ErrorM": 205,
+          "medianDistanceToBracketM": 33,
+          "medianBandWidthM": 527,
+          "bandCoverage": 0.8611,
+          "bandCoverageCountingMissing": 0.8493,
+          "coverageLowerBound": 0.4861,
+          "coverageUpperBound": 0.9306
+        },
+        "sun": {
+          "n": 2291,
+          "sunN": 757,
+          "darkN": 1534,
+          "hits": 371,
+          "falseAlarms": 73,
+          "hitRate": 0.4901,
+          "falseAlarmRate": 0.0476,
+          "brierScore": 0.1463,
+          "balancedAccuracy": 0.7213
+        }
+      },
+      "baseline": {
+        "top": {
+          "n": 73,
+          "missingTops": 0,
+          "medianErrorM": 154,
+          "p80ErrorM": 243,
+          "pairedMedianErrorM": 154,
+          "pairedP80ErrorM": 243,
+          "medianDistanceToBracketM": 121,
+          "medianBandWidthM": 154,
+          "bandCoverage": 0.6712,
+          "bandCoverageCountingMissing": 0.6712,
+          "coverageLowerBound": 0,
+          "coverageUpperBound": 0.6986
+        },
+        "sun": {
+          "n": 2291,
+          "sunN": 757,
+          "darkN": 1534,
+          "hits": 0,
+          "falseAlarms": 0,
+          "hitRate": 0,
+          "falseAlarmRate": 0,
+          "brierScore": 0.2219,
+          "balancedAccuracy": 0.5
+        }
+      }
+    },
+    "east": {
+      "zoneHours": 674,
+      "stationCount": 5,
+      "bracketHours": 156,
+      "pairedTopHours": 156,
+      "medianObservedBracketWidthM": 357,
+      "model": {
+        "top": {
+          "n": 156,
+          "missingTops": 0,
+          "medianErrorM": 112,
+          "p80ErrorM": 242,
+          "pairedMedianErrorM": 112,
+          "pairedP80ErrorM": 242,
+          "medianDistanceToBracketM": 0,
+          "medianBandWidthM": 493,
+          "bandCoverage": 0.7692,
+          "bandCoverageCountingMissing": 0.7692,
+          "coverageLowerBound": 0.0192,
+          "coverageUpperBound": 0.891
+        },
+        "sun": {
+          "n": 2793,
+          "sunN": 1149,
+          "darkN": 1644,
+          "hits": 728,
+          "falseAlarms": 70,
+          "hitRate": 0.6336,
+          "falseAlarmRate": 0.0426,
+          "brierScore": 0.1353,
+          "balancedAccuracy": 0.7955
+        }
+      },
+      "baseline": {
+        "top": {
+          "n": 156,
+          "missingTops": 0,
+          "medianErrorM": 313,
+          "p80ErrorM": 313,
+          "pairedMedianErrorM": 313,
+          "pairedP80ErrorM": 313,
+          "medianDistanceToBracketM": 179,
+          "medianBandWidthM": 1186,
+          "bandCoverage": 0.8718,
+          "bandCoverageCountingMissing": 0.8718,
+          "coverageLowerBound": 0.2949,
+          "coverageUpperBound": 0.9231
+        },
+        "sun": {
+          "n": 2793,
+          "sunN": 1149,
+          "darkN": 1644,
+          "hits": 368,
+          "falseAlarms": 225,
+          "hitRate": 0.3203,
+          "falseAlarmRate": 0.1369,
+          "brierScore": 0.2229,
+          "balancedAccuracy": 0.5917
+        }
+      }
+    },
+    "alpine": {
+      "zoneHours": 666,
+      "stationCount": 4,
+      "bracketHours": 7,
+      "pairedTopHours": 0,
+      "medianObservedBracketWidthM": 59,
+      "model": {
+        "top": {
+          "n": 0,
+          "missingTops": 7,
+          "medianErrorM": null,
+          "p80ErrorM": null,
+          "pairedMedianErrorM": null,
+          "pairedP80ErrorM": null,
+          "medianDistanceToBracketM": null,
+          "medianBandWidthM": null,
+          "bandCoverage": null,
+          "bandCoverageCountingMissing": 0,
+          "coverageLowerBound": null,
+          "coverageUpperBound": null
+        },
+        "sun": {
+          "n": 1901,
+          "sunN": 1212,
+          "darkN": 689,
+          "hits": 967,
+          "falseAlarms": 67,
+          "hitRate": 0.7979,
+          "falseAlarmRate": 0.0972,
+          "brierScore": 0.1151,
+          "balancedAccuracy": 0.8503
+        }
+      },
+      "baseline": {
+        "top": {
+          "n": 7,
+          "missingTops": 0,
+          "medianErrorM": 284,
+          "p80ErrorM": 284,
+          "pairedMedianErrorM": null,
+          "pairedP80ErrorM": null,
+          "medianDistanceToBracketM": 255,
+          "medianBandWidthM": 1176,
+          "bandCoverage": 0.2857,
+          "bandCoverageCountingMissing": 0.2857,
+          "coverageLowerBound": 0,
+          "coverageUpperBound": 0.2857
+        },
+        "sun": {
+          "n": 1901,
+          "sunN": 1212,
+          "darkN": 689,
+          "hits": 1212,
+          "falseAlarms": 689,
+          "hitRate": 1,
+          "falseAlarmRate": 1,
+          "brierScore": 0.2378,
+          "balancedAccuracy": 0.5
+        }
+      }
+    },
+    "south": {
+      "zoneHours": 680,
+      "stationCount": 4,
+      "bracketHours": 0,
+      "pairedTopHours": 0,
+      "medianObservedBracketWidthM": null,
+      "model": {
+        "top": {
+          "n": 0,
+          "missingTops": 0,
+          "medianErrorM": null,
+          "p80ErrorM": null,
+          "pairedMedianErrorM": null,
+          "pairedP80ErrorM": null,
+          "medianDistanceToBracketM": null,
+          "medianBandWidthM": null,
+          "bandCoverage": null,
+          "bandCoverageCountingMissing": null,
+          "coverageLowerBound": null,
+          "coverageUpperBound": null
+        },
+        "sun": {
+          "n": 2090,
+          "sunN": 1266,
+          "darkN": 824,
+          "hits": 986,
+          "falseAlarms": 52,
+          "hitRate": 0.7788,
+          "falseAlarmRate": 0.0631,
+          "brierScore": 0.1169,
+          "balancedAccuracy": 0.8579
+        }
+      },
+      "baseline": {
+        "top": {
+          "n": 0,
+          "missingTops": 0,
+          "medianErrorM": null,
+          "p80ErrorM": null,
+          "pairedMedianErrorM": null,
+          "pairedP80ErrorM": null,
+          "medianDistanceToBracketM": null,
+          "medianBandWidthM": null,
+          "bandCoverage": null,
+          "bandCoverageCountingMissing": null,
+          "coverageLowerBound": null,
+          "coverageUpperBound": null
+        },
+        "sun": {
+          "n": 2090,
+          "sunN": 1266,
+          "darkN": 824,
+          "hits": 1266,
+          "falseAlarms": 824,
+          "hitRate": 1,
+          "falseAlarmRate": 1,
+          "brierScore": 0.2451,
+          "balancedAccuracy": 0.5
+        }
+      }
+    }
+  },
+  "methodology": {
+    "top": "The reference is the midpoint of a valley-to-summit bracket compatible with fog or low stratus. Top errors use absolute metres. Paired errors use hours where both forecasts produced a top. Distance to the bracket is zero inside the bracket.",
+    "band": "The nominal 80% model band uses the 10th and 90th percentiles of training midpoint residuals. Coverage tests the midpoint. Full containment and any overlap bound coverage of an unknown top inside the observed bracket.",
+    "sun": "Station-hours with unambiguous direct sunshine or darkness after terrain and empirical exposure screening. Sun is predicted when app sun probability is ≥ 0.55. Darkness includes cloud other than fog. Hit rate uses observed-sun hours and false alarm rate uses observed-dark hours.",
+    "baseline": "Winter climatology from the training period. Top is the median observed midpoint per zone with its 10th–90th percentile interval. Zones with fewer than 15 training brackets use the pooled interval. Sun is the observed sunny frequency at each station.",
+    "calibration": "Grid search minimized balanced sunshine squared error plus 0.45 times capped midpoint height error. Missing tops count as maximum height loss. Bands were then calibrated once on the training winter.",
+    "representativeness": "One ICON-D2 valley column per zone is compared to its local station transect at the observation hour midpoint. The archive stitches initial model hours, so the scores apply to short-lead sampled conditions. The live 48-hour extension was outside this evaluation. Consecutive station-hours are correlated.",
+    "anchors": {
+      "west": "NEU",
+      "central": "KLO",
+      "east": "BIZ",
+      "alpine": "CHU",
+      "south": "MAG"
+    },
+    "shadowFilter": {
+      "terrain": "200 m Copernicus DEM from public/data/terrain-height.png",
+      "attribution": "Copernicus DEM GLO-90, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+      "geometry": "Ten-minute samples including both ends of each hour, 1-degree horizon rays from station elevation to 40 km, max of three adjacent azimuths.",
+      "minimumSolarAltitudeDeg": 10,
+      "horizonClearanceDeg": 2,
+      "trainingAnalogs": "A training hour at the same station had at least 45 min sunshine and 55% Haurwitz clear-sky radiation with rounded midpoint azimuth within 4 degrees and altitude within 2 degrees."
+    },
+    "stationLabels": {
+      "sunMinMinutes": 30,
+      "sunMinClearSkyRatio": 0.45,
+      "darkMaxMinutes": 5,
+      "darkMaxClearSkyRatio": 0.62
+    },
+    "fogBrackets": {
+      "fogMinRhPercent": 90,
+      "fogMaxRainMm": 0.1,
+      "anchorMaximumHeightGapM": 250,
+      "maximumWidthM": 1500,
+      "maximumSpanKm": 37,
+      "definition": "Highest sufficiently humid dark station to lowest sunny station. Every eligible dark station lies below every sunny station and at least one humid dark station is near the valley anchor elevation. Compatible with fog or low stratus."
+    }
+  },
+  "sources": {
+    "observations": "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-smn",
+    "observationLicense": "https://opendatadocs.meteoswiss.ch/a-data-groundbased/a1-automatic-weather-stations",
+    "forecast": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+    "forecastDocumentation": "https://open-meteo.com/en/docs/historical-forecast-api",
+    "forecastLicense": "https://open-meteo.com/en/licence"
+  }
+}

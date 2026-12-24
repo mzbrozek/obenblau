@@ -1,0 +1,102 @@
+[
+  {
+    "id": "hintere-wasserfallen",
+    "name": "Hintere Wasserfallen",
+    "region": "Jura",
+    "lat": 47.3718158,
+    "lon": 7.7029153,
+    "elev": 957,
+    "station": {
+      "id": "8500089",
+      "name": "Wasserfallen",
+      "lat": 47.37365,
+      "lon": 7.69999
+    },
+    "walkMin": 10,
+    "access": "Cable car",
+    "kind": "terrace",
+    "url": "https://www.region-wasserfallen.ch/infos/oeffnungszeiten/",
+    "viewDir": 0,
+    "seasonal": true
+  },
+  {
+    "id": "rosinli",
+    "name": "Rosinli",
+    "region": "Plateau",
+    "lat": 47.3435001,
+    "lon": 8.8337102,
+    "elev": 825,
+    "station": {
+      "id": "8503622",
+      "name": "Adetswil, Sunneberg",
+      "lat": 47.338677,
+      "lon": 8.841857
+    },
+    "walkMin": 20,
+    "access": "Bus",
+    "kind": "terrace",
+    "url": "https://www.vzo.ch/fahrplanwechsel-2026",
+    "viewDir": 225,
+    "seasonal": false
+  },
+  {
+    "id": "siblinger-randenhaus",
+    "name": "Siblinger Randenhaus",
+    "region": "Jura",
+    "lat": 47.7296633,
+    "lon": 8.5385008,
+    "elev": 830,
+    "station": {
+      "id": "8512785",
+      "name": "Siblingen, Randenhaus",
+      "lat": 47.729973,
+      "lon": 8.53819
+    },
+    "walkMin": 3,
+    "access": "Fair-weather Sunday and holiday bus",
+    "kind": "terrace",
+    "url": "https://naturpark-schaffhausen.ch/de/tourismus-und-freizeit/reisen-mit-oev/randenbus.html",
+    "viewDir": 180,
+    "seasonal": true
+  },
+  {
+    "id": "ruine-frohburg",
+    "name": "Ruine Frohburg",
+    "region": "Jura",
+    "lat": 47.3790988,
+    "lon": 7.8896984,
+    "elev": 825,
+    "station": {
+      "id": "8578042",
+      "name": "Hauenstein, Löwen",
+      "lat": 47.377927,
+      "lon": 7.872179
+    },
+    "walkMin": 35,
+    "access": "Bus",
+    "kind": "viewpoint",
+    "url": "https://bogg.ch/fahrplan/",
+    "viewDir": 180,
+    "seasonal": false
+  },
+  {
+    "id": "schatzboehl",
+    "name": "Schatzböhl",
+    "region": "Plateau",
+    "lat": 47.390291,
+    "lon": 8.905222,
+    "elev": 892,
+    "station": {
+      "id": "8581687",
+      "name": "Sternenberg, Sunnenbad",
+      "lat": 47.389702,
+      "lon": 8.906185
+    },
+    "walkMin": 5,
+    "access": "Bus",
+    "kind": "viewpoint",
+    "url": "https://www.postauto.ch/de/freizeitangebote/ausflugstipps/sternenberg",
+    "viewDir": 180,
+    "seasonal": false
+  }
+]

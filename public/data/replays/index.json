@@ -1,0 +1,30 @@
+[
+  {
+    "date": "2024-12-28",
+    "title_en": "Sun on Lägern",
+    "title_de": "Sonne auf der Lägern",
+    "note_en": "From 12:00 to 13:00 CET, Zürich-Fluntern (604 m) had no sunshine while Lägern (845 m) had 60 minutes.",
+    "note_de": "Von 12 bis 13 Uhr MEZ meldete Zürich-Fluntern (604 m) keinen Sonnenschein, die Lägern (845 m) dagegen 60 Minuten."
+  },
+  {
+    "date": "2025-01-01",
+    "title_en": "Shallow fog by Lake Constance",
+    "title_de": "Tiefer Nebel am Bodensee",
+    "note_en": "From 12:00 to 13:00 CET, Altenrhein (398 m) had no sunshine while Bischofszell (507 m) had 60 minutes.",
+    "note_de": "Von 12 bis 13 Uhr MEZ meldete Altenrhein (398 m) keinen Sonnenschein, Bischofszell (507 m) dagegen 60 Minuten."
+  },
+  {
+    "date": "2024-11-07",
+    "title_en": "Fog between Chaumont and Chasseral",
+    "title_de": "Nebel zwischen Chaumont und Chasseral",
+    "note_en": "From 10:00 to 11:00 CET, Chaumont (1,136 m) had no sunshine while Chasseral (1,594 m) had 60 minutes.",
+    "note_de": "Von 10 bis 11 Uhr MEZ meldete Chaumont (1’136 m) keinen Sonnenschein, der Chasseral (1’594 m) dagegen 60 Minuten."
+  },
+  {
+    "date": "2025-12-30",
+    "title_en": "High fog below the Pizol hut",
+    "title_de": "Hochnebel unter der Pizolhütte",
+    "note_en": "Technorama documented fog near 1,800 m and clear skies at the Pizol hut. Hörnli recorded no sunshine and Säntis had 60 minutes from 11:00 to 12:00 CET.",
+    "note_de": "Das Technorama dokumentierte Nebel auf rund 1’800 m und klaren Himmel an der Pizolhütte. Von 11 bis 12 Uhr MEZ blieb das Hörnli ohne Sonne, auf dem Säntis schien sie 60 Minuten."
+  }
+]

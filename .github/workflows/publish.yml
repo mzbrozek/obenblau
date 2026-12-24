@@ -1,0 +1,48 @@
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 * * * *' # a new shared forecast every hour
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+      - name: Fetch the shared forecast
+        id: forecast
+        run: node tools/forecast.ts public/data/forecast.json "https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}/data/forecast.json"
+      # Without a new forecast the hourly run has nothing to publish. Browsers then ask Open-Meteo themselves.
+      - name: Install, test and build
+        if: github.event_name != 'schedule' || steps.forecast.outputs.fresh == 'true'
+        run: npm ci && npm test && npm run build
+      - uses: actions/configure-pages@v6
+        if: github.event_name != 'schedule' || steps.forecast.outputs.fresh == 'true'
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'schedule' || steps.forecast.outputs.fresh == 'true'
+        with:
+          path: dist
+      - name: Deploy
+        id: deploy
+        if: github.event_name != 'schedule' || steps.forecast.outputs.fresh == 'true'
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.claude/
+.DS_Store
+# Fetched by the publishing workflow
+public/data/forecast.json
+# Working notes and print files
+docs/
+poster/
+# From tools, only scripts and hand-made inputs. Raw downloads stay out.
+tools/**
+!tools/**/
+!tools/**/*.py
+!tools/**/*.ts
+!tools/**/README.md
+!tools/**/*.tsv
+!tools/**/candidates.json
+!tools/fog/calibration.json
+!tools/fog/replay-selection.json
+**/cache/
+**/*venv/
+**/__pycache__/

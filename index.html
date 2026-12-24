@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Obenblau: find the sun above the fog</title>
+<meta name="description" content="Where to stand in direct sun today in Switzerland, how long it lasts, and when to leave.">
+<meta name="theme-color" content="#dfe6ef"><meta property="og:title" content="Obenblau: find the sun above the fog"><meta property="og:description" content="Where to stand in direct sun today in Switzerland, how long it lasts, and when to leave."><meta property="og:url" content="https://mzbrozek.github.io/obenblau/"><meta property="og:image" content="https://mzbrozek.github.io/obenblau/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><link rel="icon" href="./icon.svg" type="image/svg+xml">
+</head>
+<body data-light="day">
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<header><a class="mark" href="./" aria-label="Obenblau">Obenblau</a><nav><button id="replays" aria-haspopup="menu"></button><button id="skill"></button><button id="lang"></button></nav></header>
+<main id="bank">
+  <section id="say" aria-live="polite"><h1 id="sentence"></h1><p id="note"></p></section>
+  <section id="picks"><div id="list" role="radiogroup"></div></section>
+  <section id="cutbox"><svg id="cut" role="img"></svg><div id="tripline"></div></section>
+  <section id="time"><button id="play"></button><div class="track"><svg id="bars" aria-hidden="true"></svg><input id="scrub" type="range" min="0" max="1" step="any"></div><output id="clock"></output><p id="foot"><span id="key"></span><span id="fresh"></span></p></section>
+</main>
+<dialog id="dialog"></dialog>
+<div id="veil"><span>Obenblau</span></div>
+<script type="module" src="/src/main.ts"></script>
+</body></html>

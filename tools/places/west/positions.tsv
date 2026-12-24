@@ -1,0 +1,38 @@
+id	x	y	offset_x	offset_y	gazetteer_class	gazetteer_query
+gurten					Haupthuegel	Gurten
+weissenstein	480	183	300	20		
+chaumont	686	179	600	20		
+vue-des-alpes	207	552	0	340		
+col-du-mollendruz	361	480	300	340		
+les-pleiades	195	824	0	660		
+rochers-de-naye	407	836	300	660		
+vounetz	780	739	600	660		
+moleson					Aussichtspunkt	Le Moléson
+col-de-bretaye	457	145	300	20		
+la-berneuse	672	159	600	20		
+niederhorn	377	536	300	340		
+stockhorn	723	490	600	340		
+kleine-scheidegg	241	837	0	660		
+eigergletscher	510	872	300	660		
+maennlichen					<i>Gipfel</i>	Männlichen
+grindelwald-first	139	256	0	20		
+schilthorn					Hauptgipfel	Schilthorn
+birg	730	195	600	20		
+sunnbuel	134	510	0	340		
+engstligenalp	738	539	600	340		
+tschentenalp	164	838	0	660		
+gornergrat	548	813	300	660		
+riffelberg	732	832	600	660		
+rotenboden	143	190	0	20		
+sunnegga	447	246	300	20		
+rothorn-zermatt	777	247	600	20		
+eggishorn	155	389	0	340		
+moosfluh	441	466	300	340		
+kreuzboden	640	490	600	340		
+magglingen	407	244	300	20		
+les-rasses	772	218	600	20		
+mont-soleil					j3l-meta	https://www.j3l.ch/en/P38355/planning/belvedere-of-mont-soleil
+st-cergue					Lokalname	Vieux Château Saint Cergue
+gemmipass	714	534	600	340		
+mont-fort					Hauptgipfel	Mont Fort
+hohsaas	747	826	600	660		

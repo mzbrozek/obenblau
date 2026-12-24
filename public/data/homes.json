@@ -1,0 +1,587 @@
+[
+  {
+    "id": "aarau",
+    "name": "Aarau",
+    "lat": 47.391362,
+    "lon": 8.051277,
+    "elev": 384,
+    "station": {
+      "id": "8502113",
+      "name": "Aarau",
+      "lat": 47.391362,
+      "lon": 8.051277
+    }
+  },
+  {
+    "id": "altdorf",
+    "name": "Altdorf",
+    "lat": 46.875739,
+    "lon": 8.631579,
+    "elev": 447,
+    "station": {
+      "id": "8505113",
+      "name": "Altdorf UR",
+      "lat": 46.875739,
+      "lon": 8.631579
+    }
+  },
+  {
+    "id": "appenzell",
+    "name": "Appenzell",
+    "lat": 47.328534,
+    "lon": 9.409529,
+    "elev": 786,
+    "station": {
+      "id": "8506286",
+      "name": "Appenzell",
+      "lat": 47.328534,
+      "lon": 9.409529
+    }
+  },
+  {
+    "id": "baden",
+    "name": "Baden",
+    "lat": 47.476422,
+    "lon": 8.30771,
+    "elev": 386,
+    "station": {
+      "id": "8503504",
+      "name": "Baden",
+      "lat": 47.476422,
+      "lon": 8.30771
+    }
+  },
+  {
+    "id": "basel",
+    "name": "Basel",
+    "lat": 47.547413,
+    "lon": 7.58956,
+    "elev": 277,
+    "station": {
+      "id": "8500010",
+      "name": "Basel SBB",
+      "lat": 47.547413,
+      "lon": 7.58956
+    }
+  },
+  {
+    "id": "bellinzona",
+    "name": "Bellinzona",
+    "lat": 46.195433,
+    "lon": 9.029515,
+    "elev": 241,
+    "station": {
+      "id": "8505213",
+      "name": "Bellinzona",
+      "lat": 46.195433,
+      "lon": 9.029515
+    }
+  },
+  {
+    "id": "bern",
+    "name": "Bern",
+    "lat": 46.948831,
+    "lon": 7.439129,
+    "elev": 540,
+    "station": {
+      "id": "8507000",
+      "name": "Bern",
+      "lat": 46.948831,
+      "lon": 7.439129
+    }
+  },
+  {
+    "id": "biel",
+    "name": "Biel/Bienne",
+    "lat": 47.132895,
+    "lon": 7.24291,
+    "elev": 436,
+    "station": {
+      "id": "8504300",
+      "name": "Biel/Bienne",
+      "lat": 47.132895,
+      "lon": 7.24291
+    }
+  },
+  {
+    "id": "brig",
+    "name": "Brig",
+    "lat": 46.319426,
+    "lon": 7.988098,
+    "elev": 678,
+    "station": {
+      "id": "8501609",
+      "name": "Brig",
+      "lat": 46.319426,
+      "lon": 7.988098
+    }
+  },
+  {
+    "id": "bulle",
+    "name": "Bulle",
+    "lat": 46.619226,
+    "lon": 7.053006,
+    "elev": 771,
+    "station": {
+      "id": "8504086",
+      "name": "Bulle",
+      "lat": 46.619226,
+      "lon": 7.053006
+    }
+  },
+  {
+    "id": "burgdorf",
+    "name": "Burgdorf",
+    "lat": 47.060703,
+    "lon": 7.621693,
+    "elev": 534,
+    "station": {
+      "id": "8508005",
+      "name": "Burgdorf",
+      "lat": 47.060703,
+      "lon": 7.621693
+    }
+  },
+  {
+    "id": "chur",
+    "name": "Chur",
+    "lat": 46.853087,
+    "lon": 9.528942,
+    "elev": 585,
+    "station": {
+      "id": "8509000",
+      "name": "Chur",
+      "lat": 46.853087,
+      "lon": 9.528942
+    }
+  },
+  {
+    "id": "davos",
+    "name": "Davos",
+    "lat": 46.791772,
+    "lon": 9.821012,
+    "elev": 1541,
+    "station": {
+      "id": "8509073",
+      "name": "Davos Platz",
+      "lat": 46.791772,
+      "lon": 9.821012
+    }
+  },
+  {
+    "id": "delemont",
+    "name": "Delémont",
+    "lat": 47.362011,
+    "lon": 7.350061,
+    "elev": 413,
+    "station": {
+      "id": "8500109",
+      "name": "Delémont",
+      "lat": 47.362011,
+      "lon": 7.350061
+    }
+  },
+  {
+    "id": "frauenfeld",
+    "name": "Frauenfeld",
+    "lat": 47.558162,
+    "lon": 8.896564,
+    "elev": 405,
+    "station": {
+      "id": "8506100",
+      "name": "Frauenfeld",
+      "lat": 47.558162,
+      "lon": 8.896564
+    }
+  },
+  {
+    "id": "fribourg",
+    "name": "Fribourg",
+    "lat": 46.803149,
+    "lon": 7.151048,
+    "elev": 629,
+    "station": {
+      "id": "8504100",
+      "name": "Fribourg/Freiburg",
+      "lat": 46.803149,
+      "lon": 7.151048
+    }
+  },
+  {
+    "id": "geneve",
+    "name": "Genève",
+    "lat": 46.210212,
+    "lon": 6.142455,
+    "elev": 388,
+    "station": {
+      "id": "8501008",
+      "name": "Genève",
+      "lat": 46.210212,
+      "lon": 6.142455
+    }
+  },
+  {
+    "id": "glarus",
+    "name": "Glarus",
+    "lat": 47.039923,
+    "lon": 9.071565,
+    "elev": 472,
+    "station": {
+      "id": "8503230",
+      "name": "Glarus",
+      "lat": 47.039923,
+      "lon": 9.071565
+    }
+  },
+  {
+    "id": "herisau",
+    "name": "Herisau",
+    "lat": 47.390164,
+    "lon": 9.276812,
+    "elev": 745,
+    "station": {
+      "id": "8506290",
+      "name": "Herisau",
+      "lat": 47.390164,
+      "lon": 9.276812
+    }
+  },
+  {
+    "id": "interlaken",
+    "name": "Interlaken",
+    "lat": 46.69112,
+    "lon": 7.870266,
+    "elev": 567,
+    "station": {
+      "id": "8507492",
+      "name": "Interlaken Ost",
+      "lat": 46.69112,
+      "lon": 7.870266
+    }
+  },
+  {
+    "id": "la-chaux-de-fonds",
+    "name": "La Chaux-de-Fonds",
+    "lat": 47.098374,
+    "lon": 6.825983,
+    "elev": 994,
+    "station": {
+      "id": "8504314",
+      "name": "La Chaux-de-Fonds",
+      "lat": 47.098374,
+      "lon": 6.825983
+    }
+  },
+  {
+    "id": "lausanne",
+    "name": "Lausanne",
+    "lat": 46.516793,
+    "lon": 6.629091,
+    "elev": 447,
+    "station": {
+      "id": "8501120",
+      "name": "Lausanne",
+      "lat": 46.516793,
+      "lon": 6.629091
+    }
+  },
+  {
+    "id": "liestal",
+    "name": "Liestal",
+    "lat": 47.484461,
+    "lon": 7.731368,
+    "elev": 319,
+    "station": {
+      "id": "8500023",
+      "name": "Liestal",
+      "lat": 47.484461,
+      "lon": 7.731368
+    }
+  },
+  {
+    "id": "locarno",
+    "name": "Locarno",
+    "lat": 46.172421,
+    "lon": 8.801361,
+    "elev": 204,
+    "station": {
+      "id": "8505400",
+      "name": "Locarno",
+      "lat": 46.172421,
+      "lon": 8.801361
+    }
+  },
+  {
+    "id": "lugano",
+    "name": "Lugano",
+    "lat": 46.005502,
+    "lon": 8.946996,
+    "elev": 335,
+    "station": {
+      "id": "8505300",
+      "name": "Lugano",
+      "lat": 46.005502,
+      "lon": 8.946996
+    }
+  },
+  {
+    "id": "luzern",
+    "name": "Luzern",
+    "lat": 47.050176,
+    "lon": 8.31018,
+    "elev": 436,
+    "station": {
+      "id": "8505000",
+      "name": "Luzern",
+      "lat": 47.050176,
+      "lon": 8.31018
+    }
+  },
+  {
+    "id": "martigny",
+    "name": "Martigny",
+    "lat": 46.105831,
+    "lon": 7.07912,
+    "elev": 467,
+    "station": {
+      "id": "8501500",
+      "name": "Martigny",
+      "lat": 46.105831,
+      "lon": 7.07912
+    }
+  },
+  {
+    "id": "neuchatel",
+    "name": "Neuchâtel",
+    "lat": 46.996728,
+    "lon": 6.935704,
+    "elev": 479,
+    "station": {
+      "id": "8504221",
+      "name": "Neuchâtel",
+      "lat": 46.996728,
+      "lon": 6.935704
+    }
+  },
+  {
+    "id": "nyon",
+    "name": "Nyon",
+    "lat": 46.384418,
+    "lon": 6.23597,
+    "elev": 406,
+    "station": {
+      "id": "8501030",
+      "name": "Nyon",
+      "lat": 46.384418,
+      "lon": 6.23597
+    }
+  },
+  {
+    "id": "olten",
+    "name": "Olten",
+    "lat": 47.351934,
+    "lon": 7.907699,
+    "elev": 397,
+    "station": {
+      "id": "8500218",
+      "name": "Olten",
+      "lat": 47.351934,
+      "lon": 7.907699
+    }
+  },
+  {
+    "id": "rapperswil",
+    "name": "Rapperswil",
+    "lat": 47.224888,
+    "lon": 8.816749,
+    "elev": 409,
+    "station": {
+      "id": "8503110",
+      "name": "Rapperswil SG",
+      "lat": 47.224888,
+      "lon": 8.816749
+    }
+  },
+  {
+    "id": "sargans",
+    "name": "Sargans",
+    "lat": 47.044827,
+    "lon": 9.446261,
+    "elev": 482,
+    "station": {
+      "id": "8509411",
+      "name": "Sargans",
+      "lat": 47.044827,
+      "lon": 9.446261
+    }
+  },
+  {
+    "id": "sarnen",
+    "name": "Sarnen",
+    "lat": 46.894606,
+    "lon": 8.247496,
+    "elev": 474,
+    "station": {
+      "id": "8508314",
+      "name": "Sarnen",
+      "lat": 46.894606,
+      "lon": 8.247496
+    }
+  },
+  {
+    "id": "schaffhausen",
+    "name": "Schaffhausen",
+    "lat": 47.698284,
+    "lon": 8.632756,
+    "elev": 404,
+    "station": {
+      "id": "8503424",
+      "name": "Schaffhausen",
+      "lat": 47.698284,
+      "lon": 8.632756
+    }
+  },
+  {
+    "id": "schwyz",
+    "name": "Schwyz",
+    "lat": 47.026398,
+    "lon": 8.632154,
+    "elev": 455,
+    "station": {
+      "id": "8505006",
+      "name": "Schwyz",
+      "lat": 47.026398,
+      "lon": 8.632154
+    }
+  },
+  {
+    "id": "sion",
+    "name": "Sion",
+    "lat": 46.227553,
+    "lon": 7.359196,
+    "elev": 491,
+    "station": {
+      "id": "8501506",
+      "name": "Sion",
+      "lat": 46.227553,
+      "lon": 7.359196
+    }
+  },
+  {
+    "id": "solothurn",
+    "name": "Solothurn",
+    "lat": 47.20419,
+    "lon": 7.542686,
+    "elev": 432,
+    "station": {
+      "id": "8500207",
+      "name": "Solothurn",
+      "lat": 47.20419,
+      "lon": 7.542686
+    }
+  },
+  {
+    "id": "st-gallen",
+    "name": "St. Gallen",
+    "lat": 47.423177,
+    "lon": 9.369896,
+    "elev": 670,
+    "station": {
+      "id": "8506302",
+      "name": "St. Gallen",
+      "lat": 47.423177,
+      "lon": 9.369896
+    }
+  },
+  {
+    "id": "stans",
+    "name": "Stans",
+    "lat": 46.958397,
+    "lon": 8.366576,
+    "elev": 451,
+    "station": {
+      "id": "8508391",
+      "name": "Stans",
+      "lat": 46.958397,
+      "lon": 8.366576
+    }
+  },
+  {
+    "id": "thun",
+    "name": "Thun",
+    "lat": 46.754852,
+    "lon": 7.629607,
+    "elev": 560,
+    "station": {
+      "id": "8507100",
+      "name": "Thun",
+      "lat": 46.754852,
+      "lon": 7.629607
+    }
+  },
+  {
+    "id": "uster",
+    "name": "Uster",
+    "lat": 47.35037,
+    "lon": 8.718707,
+    "elev": 464,
+    "station": {
+      "id": "8503125",
+      "name": "Uster",
+      "lat": 47.35037,
+      "lon": 8.718707
+    }
+  },
+  {
+    "id": "winterthur",
+    "name": "Winterthur",
+    "lat": 47.500333,
+    "lon": 8.723818,
+    "elev": 439,
+    "station": {
+      "id": "8506000",
+      "name": "Winterthur",
+      "lat": 47.500333,
+      "lon": 8.723818
+    }
+  },
+  {
+    "id": "yverdon-les-bains",
+    "name": "Yverdon-les-Bains",
+    "lat": 46.781543,
+    "lon": 6.640948,
+    "elev": 435,
+    "station": {
+      "id": "8504200",
+      "name": "Yverdon-les-Bains",
+      "lat": 46.781543,
+      "lon": 6.640948
+    }
+  },
+  {
+    "id": "zug",
+    "name": "Zug",
+    "lat": 47.173709,
+    "lon": 8.51505,
+    "elev": 424,
+    "station": {
+      "id": "8502204",
+      "name": "Zug",
+      "lat": 47.173709,
+      "lon": 8.51505
+    }
+  },
+  {
+    "id": "zurich",
+    "name": "Zürich",
+    "lat": 47.378176,
+    "lon": 8.540212,
+    "elev": 408,
+    "station": {
+      "id": "8503000",
+      "name": "Zürich HB",
+      "lat": 47.378176,
+      "lon": 8.540212
+    }
+  }
+]

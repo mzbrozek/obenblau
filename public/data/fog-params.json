@@ -1,0 +1,10 @@
+{
+  "moistRh": 82,
+  "minSurfaceRh": 68,
+  "maxBaseHeight": 180,
+  "maxDepth": 1800,
+  "inversionBias": 0.08,
+  "probabilityBias": -1.6,
+  "bandBelow": 229,
+  "bandAbove": 298
+}

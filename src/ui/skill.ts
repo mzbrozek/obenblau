@@ -1,0 +1,27 @@
+import type { Lang } from './copy.ts';
+interface Sun { n: number; sunN: number; hits: number; falseAlarms: number; hitRate: number }
+interface Top { n: number; missingTops: number; pairedMedianErrorM: number; pairedP80ErrorM: number; bandCoverage: number }
+interface Block { stationCount: number; bracketHours: number; model: { top: Top; sun: Sun }; baseline: { top: Top; sun: Sun } }
+export interface SkillReport { overall: Block; byZone: Record<string, Block>; heldOut: { datesInclusiveUtc: [string, string]; mixedStationHours: number } }
+const pc = (x: number) => Math.round(x * 100), right = (s: Sun) => pc(s.hits / Math.max(1, s.hits + s.falseAlarms));
+/** Every number is computed from the backtest file, nothing is typed in by hand. */
+export function skillPage(s: SkillReport, lang: Lang) {
+  const o = s.overall, m = o.model, b = o.baseline, n = m.sun.n.toLocaleString('de-CH'), de = lang === 'de', worse = m.top.pairedMedianErrorM > b.top.pairedMedianErrorM, mixed = s.heldOut.mixedStationHours.toLocaleString('de-CH'), held = Math.round(m.top.bandCoverage * m.top.n);
+  const zones: Record<string, [string, string]> = { west: ['Western Plateau', 'Westliches Mittelland'], central: ['Zürich and Aargau', 'Zürich und Aargau'], east: ['Eastern Switzerland', 'Ostschweiz'], alpine: ['Alpine valleys', 'Alpentäler'], south: ['Ticino', 'Tessin'] };
+  const rows = Object.entries(s.byZone).map(([k, z]) => `<tr><td>${zones[k]?.[de ? 1 : 0] ?? k}</td><td>${right(z.model.sun)}%</td><td>${pc(z.model.sun.hitRate)}%</td></tr>`).join('');
+  const src = `<p><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (DWD ICON-D2, CC BY 4.0) · <a href="https://www.meteoswiss.admin.ch/" target="_blank" rel="noopener">MeteoSwiss</a> SwissMetNet · Copernicus DEM GLO-30 / GLO-90, © DLR e.V. 2010–2014, © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA · <a href="https://transport.opendata.ch/" target="_blank" rel="noopener">transport.opendata.ch</a> · <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (CC BY 4.0) · swisstopo · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>`;
+  return de ? `<h2>Von 100 Stunden mit Sonnenprognose hatte die Wetterstation in ${right(m.sun)} tatsächlich Sonne.</h2>
+<p>Geprüft Stunde für Stunde an ${n} Messungen von ${o.stationCount} Wetterstationen, November 2025 bis Februar 2026. Dieser Winter wurde beim Abstimmen nicht verwendet. ${mixed} weitere Stunden waren weder klar sonnig noch klar grau und zählen nicht mit.</p>
+<p>Von 100 sonnigen Stunden fand das Modell ${pc(m.sun.hitRate)}. Die übrigen hat es verpasst. Ein Winterdurchschnitt pro Station lag nur in ${right(b.sun)} von 100 Fällen richtig.</p>
+<table><tr><th>Region</th><th>Sonne stimmte</th><th>Sonne gefunden</th></tr>${rows}</table>
+<p>Die Prüfung gilt für einzelne Stunden, kurzfristige Prognosen und einen Prognosepunkt pro Region. Ganze Ausflüge und der zweite Tag wurden nicht geprüft und sind vermutlich weniger zuverlässig.</p>
+<h2>Die Nebelgrenze ist eine Spanne.</h2><p>Niemand misst die Nebelgrenze direkt. Verglichen wird deshalb mit der Mitte zwischen der höchsten grauen und der tiefsten sonnigen Station, in ${o.bracketHours} Stunden${m.top.missingTops ? ` (in ${m.top.missingTops} davon nannte das Modell keine Grenze)` : ''}. Der typische Unterschied beträgt ${m.top.pairedMedianErrorM} m, in 8 von 10 Fällen höchstens ${m.top.pairedP80ErrorM} m.${worse ? ` Beim typischen Unterschied war der reine Winterdurchschnitt sogar besser (${b.top.pairedMedianErrorM} m).` : ''} Die gezeigte Spanne enthielt diese Mitte in ${held} von ${m.top.n} Stunden.</p>
+<p>Schneegrenze und Farben der Karte sind Darstellung, keine Messung. Vor der Reise bitte Bahnbetrieb und Lawinenlage prüfen.</p><h2>Daten</h2>${src}`
+  : `<h2>Of 100 hours forecast as sunny, the weather station measured sun in ${right(m.sun)}.</h2>
+<p>Checked hour by hour against ${n} measurements at ${o.stationCount} weather stations, November 2025 to February 2026. That winter was not used to tune the model. Another ${mixed} hours were neither clearly sunny nor clearly grey and are not counted.</p>
+<p>Of every 100 sunny hours it found ${pc(m.sun.hitRate)} and missed the rest. A plain winter average for each station was right only ${right(b.sun)} times in 100.</p>
+<table><tr><th>Region</th><th>Said sun, was right</th><th>Sunny hours found</th></tr>${rows}</table>
+<p>The test covers single hours, short-range forecasts and one forecast point per region. Whole outings and the second day were not tested, so expect them to be less reliable.</p>
+<h2>The fog top is a range.</h2><p>Nobody measures the fog top directly, so it is compared with the middle between the highest grey station and the lowest sunny one, in ${o.bracketHours} hours${m.top.missingTops ? ` (in ${m.top.missingTops} of them the model named no top)` : ''}. The typical difference is ${m.top.pairedMedianErrorM} m, and at most ${m.top.pairedP80ErrorM} m in 8 of 10 cases.${worse ? ` On the typical difference, a plain winter average did better (${b.top.pairedMedianErrorM} m).` : ''} The range shown contained that middle in ${held} of ${m.top.n} hours.</p>
+<p>The snow line and colours of the map are illustration, not measurement. Check lift operation and avalanche conditions before you travel.</p><h2>Data</h2>${src}`;
+}
