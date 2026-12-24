@@ -4,7 +4,7 @@ import { common, compositeFrag, shadowFrag, terrainFrag, terrainVert } from './s
 import { skyAt } from './sky.ts';
 import { sunPosition } from '../core/sun.ts';
 import { toLV95 } from '../core/lv95.ts';
-import { groundAt, loadGround, type Ground, type TerrainMeta } from './ground.ts';
+import { groundAt, kept, loadGround, type Ground, type TerrainMeta } from './ground.ts';
 
 const OE = 2660000, ON = 1185000; // scene origin, LV95
 export const toScene = (e: number, n: number) => ({ x: (e - OE) / 1000, z: (ON - n) / 1000 });
@@ -36,7 +36,7 @@ export class Engine {
     const half = new Uint16Array(heights.length); for (let i = 0; i < half.length; i++) half[i] = THREE.DataUtils.toHalfFloat(heights[i] / 1000);
     const tH = new THREE.DataTexture(half, meta.cols, meta.rows, THREE.RedFormat, THREE.HalfFloatType);
     tH.minFilter = tH.magFilter = THREE.LinearFilter; tH.needsUpdate = true;
-    const tl = new THREE.TextureLoader(); const img = (u: string) => tl.loadAsync(u).then((t) => { t.flipY = false; t.colorSpace = THREE.NoColorSpace; t.anisotropy = 8; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; return t; });
+    const tl = new THREE.TextureLoader(); const img = async (u: string) => { const at = URL.createObjectURL(await (await kept(u)).blob()); return tl.loadAsync(at).finally(() => URL.revokeObjectURL(at)).then((t) => { t.flipY = false; t.colorSpace = THREE.NoColorSpace; t.anisotropy = 8; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; return t; }); };
     const [tN, tSky, tL] = await Promise.all([img(b + 'terrain-normal.webp'), img(b + 'terrain-sky.webp'), lightsUrl ? img(b + lightsUrl) : Promise.resolve(this.flat())]);
     const w = (meta.cols * meta.cell) / 1000, d = (meta.rows * meta.cell) / 1000, o = toScene(meta.e0 - meta.cell / 2, meta.n0 + meta.cell / 2);
     this.srt = new THREE.WebGLRenderTarget(950, 625, { type: THREE.HalfFloatType, format: THREE.RGFormat, depthBuffer: false });

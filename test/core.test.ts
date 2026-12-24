@@ -39,3 +39,14 @@ test('the shared forecast is used while recent, then a direct one, and an old on
   assert.equal(await pick(async () => aged(4), down), 'shared'); assert.equal(await pick(async () => aged(10), down), 'none'); assert.equal(await pick(async () => ({ ...aged(1), points: [] })), 'direct');
 });
 test('the smaller shared file keeps gaps as gaps', () => { const f = fc(900.4, 0.55555); f.points[0].top[3] = null; const c = compact(f).points[0]; assert.equal(c.top[3], null); assert.equal(c.top[0], 900); assert.equal(c.p[0], 0.556); });
+test('terrain is downloaded once, still loads without storage, and a sign-in page is never kept', async (t) => {
+  const { kept } = await import('../src/scene/ground.ts'), g = globalThis as Record<string, unknown>, was = { fetch: g.fetch, caches: Object.getOwnPropertyDescriptor(globalThis, 'caches') };
+  t.after(() => { g.fetch = was.fetch; if (was.caches) Object.defineProperty(globalThis, 'caches', was.caches); else delete g.caches; });
+  const boxes = new Map<string, Map<string, Response>>([['obenblau-terrain-0', new Map()], ['another-app', new Map()]]); let asked = 0, type = 'image/png', status = 200;
+  const use = (value: unknown) => Object.defineProperty(globalThis, 'caches', { value, configurable: true, writable: true });
+  use({ keys: async () => [...boxes.keys()], delete: async (k: string) => boxes.delete(k), open: async (k: string) => { const b = boxes.get(k) ?? new Map<string, Response>(); boxes.set(k, b); return { match: async (u: string) => b.get(u)?.clone(), put: async (u: string, r: Response) => { b.set(u, r); } }; } });
+  g.fetch = async () => { asked++; return new Response('x', { status, headers: { 'content-type': type } }); };
+  await kept('a.png'); assert.equal(await (await kept('a.png')).text(), 'x'); assert.equal(asked, 1); assert.deepEqual([...boxes.keys()], ['another-app', 'obenblau-terrain-1']);
+  type = 'text/html'; await kept('b.png'); await kept('b.png'); assert.equal(asked, 3); status = 404; await assert.rejects(kept('c.png'));
+  status = 200; type = 'image/png'; use(undefined); assert.equal(await (await kept('d.png')).text(), 'x'); use({ keys: async () => { throw new Error('blocked'); } }); assert.equal((await kept('d.png')).status, 200);
+});
